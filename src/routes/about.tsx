@@ -20,7 +20,10 @@ function About() {
         email,
         name,
         password,
-      },
+        phone: "1234567891",
+        last_name: "koso",
+        role_id: "21de9e6b-9f75-4ce1-b2f5-8b146e19b353",
+      } as any,
       {
         onSuccess: () => {
           navigate({ href: "/", replace: true });
